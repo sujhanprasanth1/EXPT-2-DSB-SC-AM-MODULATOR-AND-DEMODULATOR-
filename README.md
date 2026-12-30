@@ -46,7 +46,5 @@ after demodulation.
 
 <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/ebd9cf7c-5035-4bc9-a7ea-85e7b7a49876" />
 
-# MODEL GRAPH
-
 # RESULT
 Thus it's been simulated successfully.
